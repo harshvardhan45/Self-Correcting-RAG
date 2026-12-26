@@ -35,49 +35,6 @@ curl -X POST http://localhost:8080/chat ^
   -d "{\"question\":\"How do I keep DB data when restarting containers?\"}"
 ```
 
-
-I’ll walk through the app entry point, RAG pipeline, UI, and Docker setup so the explanation matches the code currently pushed to GitHub.
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\app\\main.py"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\app\\graph.py"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\app\\rag.py"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\docker-compose.yml"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\requirements.txt"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\README.md"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\deployment-guide.md"
-}
-
-Read 
-Completed with input: {
-  "path": "c:\\Users\\HP\\Desktop\\self correcting using RAG\\.env.example"
-}
-
 ## What the project does
 
 This is a document question-answering app using **RAG**: it finds relevant passages in documents you add, then asks a language model to answer from those passages. “Self-correcting” means that if the first search finds no directly relevant passages, it rewrites the search query and retries.
